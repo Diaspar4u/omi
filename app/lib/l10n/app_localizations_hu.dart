@@ -8597,4 +8597,10 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Billentyűzet elrejtése';
+
+  @override
+  String get transcriptionPaused => 'Átírás szüneteltetve';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Átírás szüneteltetve — újracsatlakozás...';
 }

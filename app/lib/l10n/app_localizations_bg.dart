@@ -8595,4 +8595,10 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Скрий клавиатурата';
+
+  @override
+  String get transcriptionPaused => 'Транскрипцията е на пауза';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Транскрипцията е на пауза — повторно свързване...';
 }

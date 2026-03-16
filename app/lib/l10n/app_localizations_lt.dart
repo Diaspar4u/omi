@@ -8567,4 +8567,10 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Slėpti klaviatūrą';
+
+  @override
+  String get transcriptionPaused => 'Transkripcija pristabdyta';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transkripcija pristabdyta — jungiamasi iš naujo...';
 }

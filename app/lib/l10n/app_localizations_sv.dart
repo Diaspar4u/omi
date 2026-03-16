@@ -8563,4 +8563,10 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Dölj knappsats';
+
+  @override
+  String get transcriptionPaused => 'Transkription pausad';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transkription pausad — återansluter...';
 }

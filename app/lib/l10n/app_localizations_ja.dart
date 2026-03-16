@@ -8415,4 +8415,10 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'キーパッドを隠す';
+
+  @override
+  String get transcriptionPaused => '文字起こし一時停止中';
+
+  @override
+  String get transcriptionPausedReconnecting => '文字起こし一時停止中 — 再接続中...';
 }

@@ -8583,4 +8583,10 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Sembunyikan pad kekunci';
+
+  @override
+  String get transcriptionPaused => 'Transkripsi dijeda';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transkripsi dijeda — menyambung semula...';
 }

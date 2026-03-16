@@ -8501,4 +8501,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'إخفاء لوحة المفاتيح';
+
+  @override
+  String get transcriptionPaused => 'النسخ متوقف مؤقتًا';
+
+  @override
+  String get transcriptionPausedReconnecting => 'النسخ متوقف مؤقتًا — جارٍ إعادة الاتصال...';
 }

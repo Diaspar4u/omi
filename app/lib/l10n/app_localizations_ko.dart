@@ -8417,4 +8417,10 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => '키패드 숨기기';
+
+  @override
+  String get transcriptionPaused => '전사 일시 중지됨';
+
+  @override
+  String get transcriptionPausedReconnecting => '전사 일시 중지됨 — 재연결 중...';
 }

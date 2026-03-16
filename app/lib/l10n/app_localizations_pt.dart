@@ -8562,4 +8562,10 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Ocultar teclado';
+
+  @override
+  String get transcriptionPaused => 'Transcrição pausada';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transcrição pausada — reconectando...';
 }

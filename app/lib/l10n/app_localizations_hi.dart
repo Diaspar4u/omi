@@ -8539,4 +8539,10 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'कीपैड छुपाएं';
+
+  @override
+  String get transcriptionPaused => 'ट्रांसक्रिप्शन रुका हुआ है';
+
+  @override
+  String get transcriptionPausedReconnecting => 'ट्रांसक्रिप्शन रुका हुआ — पुनः कनेक्ट हो रहा है...';
 }

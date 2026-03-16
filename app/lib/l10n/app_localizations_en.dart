@@ -8556,4 +8556,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Hide Keypad';
+
+  @override
+  String get transcriptionPaused => 'Transcription paused';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transcription paused — reconnecting...';
 }

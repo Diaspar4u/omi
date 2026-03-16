@@ -8611,4 +8611,10 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Amaga el teclat';
+
+  @override
+  String get transcriptionPaused => 'Transcripció en pausa';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transcripció en pausa — reconnectant...';
 }

@@ -8543,4 +8543,10 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Skjul tastatur';
+
+  @override
+  String get transcriptionPaused => 'Transskription sat på pause';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transskription sat på pause — genopretter forbindelse...';
 }

@@ -8587,4 +8587,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Скрыть клавиатуру';
+
+  @override
+  String get transcriptionPaused => 'Транскрипция приостановлена';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Транскрипция приостановлена — переподключение...';
 }

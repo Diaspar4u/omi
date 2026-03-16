@@ -8577,4 +8577,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Ocultar teclado';
+
+  @override
+  String get transcriptionPaused => 'Transcripción en pausa';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transcripción en pausa — reconectando...';
 }

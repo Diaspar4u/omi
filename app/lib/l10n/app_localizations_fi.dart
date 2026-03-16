@@ -8558,4 +8558,10 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Piilota näppäimistö';
+
+  @override
+  String get transcriptionPaused => 'Litterointi keskeytetty';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Litterointi keskeytetty — yhdistetään uudelleen...';
 }

@@ -8623,4 +8623,10 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Απόκρυψη πληκτρολογίου';
+
+  @override
+  String get transcriptionPaused => 'Η μεταγραφή διακόπηκε';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Η μεταγραφή διακόπηκε — επανασύνδεση...';
 }

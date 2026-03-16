@@ -8556,4 +8556,10 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Skrýt klávesnici';
+
+  @override
+  String get transcriptionPaused => 'Přepis pozastaven';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Přepis pozastaven — opětovné připojování...';
 }

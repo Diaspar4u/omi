@@ -8554,4 +8554,10 @@ class AppLocalizationsNo extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Skjul tastatur';
+
+  @override
+  String get transcriptionPaused => 'Transkripsjon pauset';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transkripsjon pauset — kobler til på nytt...';
 }

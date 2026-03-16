@@ -8515,4 +8515,10 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'ซ่อนแป้นกด';
+
+  @override
+  String get transcriptionPaused => 'การถอดเสียงหยุดชั่วคราว';
+
+  @override
+  String get transcriptionPausedReconnecting => 'การถอดเสียงหยุดชั่วคราว — กำลังเชื่อมต่อใหม่...';
 }

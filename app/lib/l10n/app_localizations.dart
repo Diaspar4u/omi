@@ -15992,6 +15992,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Hide Keypad'**
   String get phoneHideKeypad;
+
+  /// No description provided for @transcriptionPaused.
+  ///
+  /// In en, this message translates to:
+  /// **'Transcription paused'**
+  String get transcriptionPaused;
+
+  /// No description provided for @transcriptionPausedReconnecting.
+  ///
+  /// In en, this message translates to:
+  /// **'Transcription paused — reconnecting...'**
+  String get transcriptionPausedReconnecting;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

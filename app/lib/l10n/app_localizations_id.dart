@@ -8569,4 +8569,10 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Sembunyikan keypad';
+
+  @override
+  String get transcriptionPaused => 'Transkripsi dijeda';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transkripsi dijeda — menghubungkan kembali...';
 }

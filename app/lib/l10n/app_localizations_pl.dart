@@ -8578,4 +8578,10 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Ukryj klawiaturę';
+
+  @override
+  String get transcriptionPaused => 'Transkrypcja wstrzymana';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transkrypcja wstrzymana — ponowne łączenie...';
 }

@@ -8638,4 +8638,10 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Masquer le clavier';
+
+  @override
+  String get transcriptionPaused => 'Transcription en pause';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transcription en pause — reconnexion...';
 }

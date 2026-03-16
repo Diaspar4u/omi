@@ -8631,4 +8631,10 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Tastatur ausblenden';
+
+  @override
+  String get transcriptionPaused => 'Transkription pausiert';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transkription pausiert — Verbindung wird wiederhergestellt...';
 }

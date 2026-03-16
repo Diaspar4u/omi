@@ -8572,4 +8572,10 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Сховати клавіатуру';
+
+  @override
+  String get transcriptionPaused => 'Транскрипцію призупинено';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Транскрипцію призупинено — перепідключення...';
 }

@@ -8557,4 +8557,10 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Peida klahvistik';
+
+  @override
+  String get transcriptionPaused => 'Transkriptsioon peatatud';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transkriptsioon peatatud — taasühendamine...';
 }

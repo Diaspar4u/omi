@@ -8562,4 +8562,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Ẩn bàn phím';
+
+  @override
+  String get transcriptionPaused => 'Phiên âm tạm dừng';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Phiên âm tạm dừng — đang kết nối lại...';
 }

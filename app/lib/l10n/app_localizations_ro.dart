@@ -8602,4 +8602,10 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Ascunde tastatura';
+
+  @override
+  String get transcriptionPaused => 'Transcriere în pauză';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transcriere în pauză — reconectare...';
 }

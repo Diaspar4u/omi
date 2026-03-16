@@ -8587,4 +8587,10 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Toetsenbord verbergen';
+
+  @override
+  String get transcriptionPaused => 'Transcriptie gepauzeerd';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transcriptie gepauzeerd — opnieuw verbinden...';
 }

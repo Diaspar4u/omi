@@ -8405,4 +8405,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => '隐藏键盘';
+
+  @override
+  String get transcriptionPaused => '转录已暂停';
+
+  @override
+  String get transcriptionPausedReconnecting => '转录已暂停 — 正在重新连接...';
 }

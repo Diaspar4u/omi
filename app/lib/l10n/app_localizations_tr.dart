@@ -8572,4 +8572,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Tuş takımını gizle';
+
+  @override
+  String get transcriptionPaused => 'Transkripsiyon duraklatıldı';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Transkripsiyon duraklatıldı — yeniden bağlanıyor...';
 }

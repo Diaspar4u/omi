@@ -8549,4 +8549,10 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get phoneHideKeypad => 'Skryť klávesnicu';
+
+  @override
+  String get transcriptionPaused => 'Prepis pozastavený';
+
+  @override
+  String get transcriptionPausedReconnecting => 'Prepis pozastavený — opätovné pripájanie...';
 }
