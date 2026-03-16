@@ -1320,6 +1320,17 @@ class CaptureProvider extends ChangeNotifier
       usageProvider?.markAsOutOfCreditsAndRefresh();
     }
 
+    // Show brief warning when transcription drops during phone mic recording
+    if (recordingState == RecordingState.record) {
+      final ctx = MyApp.navigatorKey.currentContext;
+      if (ctx != null) {
+        AppSnackbar.showSnackbar(
+          ctx.l10n.transcriptionPausedReconnecting,
+          duration: const Duration(seconds: 3),
+        );
+      }
+    }
+
     notifyListeners();
     _startKeepAliveServices();
   }
