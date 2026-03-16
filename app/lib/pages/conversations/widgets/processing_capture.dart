@@ -312,9 +312,12 @@ class _ConversationCaptureWidgetState extends State<ConversationCaptureWidget> {
 
     // Determine if this is an OmiGlass-type device (captures photos)
     bool hasPhotos = provider.photos.isNotEmpty;
+    bool transcriptServiceStateOk = provider.transcriptServiceReady;
     String statusText = isPaused
         ? (isDeviceRecording ? context.l10n.muted : context.l10n.paused)
-        : (hasPhotos ? 'Capturing' : context.l10n.listening);
+        : hasPhotos
+            ? 'Capturing'
+            : (transcriptServiceStateOk ? context.l10n.listening : context.l10n.transcriptionPaused);
 
     // When recording is active, show the unified UI design
     if (isDeviceRecording || isPhoneRecording) {
