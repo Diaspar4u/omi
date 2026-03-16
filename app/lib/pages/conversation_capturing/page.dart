@@ -206,12 +206,22 @@ class _ConversationCapturingPageState extends State<ConversationCapturingPage> w
                     icon: const Icon(Icons.arrow_back_rounded, size: 24.0),
                   ),
                   const SizedBox(width: 4),
-                  Text(provider.photos.isNotEmpty ? "📸" : (_isMuted ? "🔇" : "🎙️")),
+                  Text(provider.photos.isNotEmpty
+                      ? "📸"
+                      : _isMuted
+                          ? "🔇"
+                          : provider.transcriptServiceReady
+                              ? "🎙️"
+                              : "⏸️"),
                   const SizedBox(width: 4),
                   Expanded(
                       child: Text(provider.photos.isNotEmpty
                           ? 'Capturing'
-                          : (_isMuted ? context.l10n.muted : context.l10n.listening))),
+                          : _isMuted
+                              ? context.l10n.muted
+                              : provider.transcriptServiceReady
+                                  ? context.l10n.listening
+                                  : context.l10n.transcriptionPaused)),
                 ],
               ),
             ),
