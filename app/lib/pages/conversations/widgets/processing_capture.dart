@@ -255,6 +255,9 @@ class _ConversationCaptureWidgetState extends State<ConversationCaptureWidget> {
       }
     } else if (!internetConnectionStateOk) {
       stateText = "Waiting for network";
+    } else if (!transcriptServiceStateOk && isUsingPhoneMic) {
+      stateText = context.l10n.transcriptionPaused;
+      statusIndicator = const PausedStatusIndicator();
     } else if (!transcriptServiceStateOk) {
       stateText = "Connecting";
     }
