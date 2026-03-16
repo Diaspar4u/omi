@@ -10302,5 +10302,7 @@
   "phoneHideKeypad": "Hide Keypad",
   "@phoneHideKeypad": {
     "description": "Label for the button to dismiss the in-call keypad"
-  }
+  },
+  "transcriptionPaused": "Transcription paused",
+  "transcriptionPausedReconnecting": "Transcription paused — reconnecting..."
 }
