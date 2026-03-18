@@ -178,9 +178,15 @@ actor RewindOCRService {
                 var fullTextLines: [String] = []
 
                 for observation in observations {
-                    guard let candidate = observation.topCandidates(1).first else { continue }
+                    let candidates = observation.topCandidates(1)
+                    guard !candidates.isEmpty, let candidate = candidates.first else { continue }
 
                     let boundingBox = observation.boundingBox
+                    // Validate bounding box to prevent crashes from corrupt Vision results
+                    guard boundingBox.origin.x.isFinite, boundingBox.origin.y.isFinite,
+                          boundingBox.width.isFinite, boundingBox.height.isFinite,
+                          boundingBox.width > 0, boundingBox.height > 0 else { continue }
+
                     let block = OCRTextBlock(
                         text: candidate.string,
                         x: Double((boundingBox.origin.x * 1000).rounded()) / 1000,
